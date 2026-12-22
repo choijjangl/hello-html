@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
+main { padding: 24px; text-align: center; }
+h1 { font-size: 1.75rem; }
+#clock { font-variant-numeric: tabular-nums; }
+button { padding: 12px 20px; font: inherit; cursor: pointer; }
