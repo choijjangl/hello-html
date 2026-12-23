@@ -1,6 +1,0 @@
-[
-  { "date": "2026-12-23", "title": "성장 기록 페이지", "detail": "만든 것을 한 줄씩 쌓아가는 페이지로 개편" },
-  { "date": "2026-12-23", "title": "자동 배포", "detail": "main에 push하면 GitHub Actions가 빌드하고 배포" },
-  { "date": "2026-12-23", "title": "첫 웹 배포", "detail": "GitHub Pages로 페이지 공개" },
-  { "date": "2026-12-23", "title": "첫 빌드", "detail": "Vite로 간단한 HTML 페이지 제작" }
-]
